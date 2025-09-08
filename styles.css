@@ -1,0 +1,92 @@
+
+Finalização e publicação
+RINALDO MIRANDA HEIL
+•
+Ontem
+100 pontos
+Caros alunos
+
+
+Finalizamos o projeto AluraFlix na última aula e agora
+chegou a hora de publicar o mesmo no GitHub. Para isso, vamos seguir o tutorial
+dessa aula. Caso não tenha salvo o projeto ou não tenha completado o mesmo, baixe
+os aquivos index.html e styles.css e publique no GitHub seguindo as instruçõesui
+
+
+Att.
+
+
+Professor Rinaldo
+
+1_3961___1a_serie_aula_36_2025.pdf
+PDF
+
+index.html
+HTML
+
+styles.htm
+HTML
+Comentários da turma
+Seus trabalhos
+Atribuído
+Comentários particulares
+body {
+    color: white;
+    background: black;
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px rgb(42, 122, 228);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(42, 122, 228);
+}
+
+.chamada {
+    background: rgb(184, 156, 213);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-videos img {
+    opacity: 0.5;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid green;
+}
+
+.categoria h2 {
+    color: rgb(42, 122, 228);
+}
